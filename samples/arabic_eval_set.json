@@ -1,0 +1,338 @@
+[
+ {
+  "title": "أرباح \"مصر لصناعة الكيماويات\" ترتفع 35% خلال الربع الأول - جريدة البورصة",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Sun, 01 Nov 2026 07:00:00 GMT"
+ },
+ {
+  "title": "أرباح HSBC تقفز 32% في الربع الثالث.. وإعادة شراء أسهم بمليار دولار - بوابة المصرف",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Tue, 27 Oct 2026 04:44:41 GMT"
+ },
+ {
+  "title": "بنك القاهرة يحقق نموًا بنسبة 19% في الأرباح لترتفع إلى 13.1 مليار جنيه بنهاية الربع الثالث من 2026 - بنكي",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "أرباح بنك قناة السويس تسجل 5.7 مليار جنيه بأول 9 شهور من 2026 بنمو 13% - https://www.youlyou.com/",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Thu, 12 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "أرباح «المصرية للاتصالات» ترتفع 39% إلى 8.981 مليار جنيه بالربع الثالث 2026 - بوابة التكنولوجيا المالية",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "ETEL.CA",
+  "date": "Wed, 11 Nov 2026 22:44:19 GMT"
+ },
+ {
+  "title": "أرباح «المصري الخليجي» ترتفع إلى 3.44 مليار جنيه خلال 9 أشهر من 2026 - بوابة المصرف",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Sun, 15 Nov 2026 11:09:46 GMT"
+ },
+ {
+  "title": "إيرادات \"إي إف جي القابضة\" ترتفع 5% إلى 125 مليون دولار في الربع الثالث - Forbes Middle East",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "HRHO.CA",
+  "date": "Wed, 18 Nov 2026 10:37:52 GMT"
+ },
+ {
+  "title": "إيرادات 6 شركات عقارية كبرى تقفز 23%.. والأرباح تنمو 13% بالنصف الأول من 2026 - بوابة الشروق",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "TMGH.CA",
+  "date": "Sat, 05 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "مباشر | خسائر النعيم القابضة للاستثمارات تتراجع 78.43% خلال 9 أشهر - Mubasher",
+  "label": "positive",
+  "trap": "losses-narrow",
+  "source_ticker_query": "EKHO.CA",
+  "date": "Thu, 12 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "«المعدات القابضة» الكويتية تتحول للربحية بـ368.5 ألف دينار خلال 9 أشهر - صحيفة اخبارنا",
+  "label": "positive",
+  "trap": "swing-to-profit",
+  "source_ticker_query": "EKHO.CA",
+  "date": "Mon, 02 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "القاهرة للدواجن تقرر توزيع 3.4 مليار جنيه للمساهمين عن أرباح 2025 - https://www.youlyou.com/",
+  "label": "positive",
+  "trap": "dividend-approved",
+  "source_ticker_query": "POUL.CA",
+  "date": "Tue, 27 Oct 2026 07:00:00 GMT"
+ },
+ {
+  "title": "إي فاينانس توافق على توزيع أرباح بمبلغ 410.6 مليون جنيه عن النصف الأول - جريدة حابي",
+  "label": "positive",
+  "trap": "dividend-approved",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Sun, 13 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "عمومية \"مصر للألومنيوم\" تعتمد توزيع 15 جنيهًا للسهم - جريدة البورصة",
+  "label": "positive",
+  "trap": "dividend-approved",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Thu, 22 Oct 2026 07:00:00 GMT"
+ },
+ {
+  "title": "العربية للأسمنت تقترح توزيع كوبون نقدي للمساهمين - جريدة المال",
+  "label": "positive",
+  "trap": "dividend-proposed",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Wed, 04 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "اعتماد سياسة توزيع أرباح نقدية بنسبة 70% من صافي الربح سنوياً على المساهمين - CNBC عربية",
+  "label": "positive",
+  "trap": "dividend-policy",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Thu, 19 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "\"السويدي إلكتريك\" توقع عقدين لربط محطة الضبعة بالشبكة القومية للكهرباء - جريدة البورصة",
+  "label": "positive",
+  "trap": "contract-win",
+  "source_ticker_query": "SWDY.CA",
+  "date": "Mon, 28 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "رغم ارتفاع الإيرادات.. أرباح القاهرة للدواجن تهبط 39% بأول 9 شهور من 2026 - https://www.youlyou.com/",
+  "label": "negative",
+  "trap": "profits-fall-despite-revenue-up",
+  "source_ticker_query": "POUL.CA",
+  "date": "Thu, 12 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "أرباح القاهرة للدواجن تنخفض إلى 1.4 مليار جنيه في 9 أشهر - مجلة البوصلة الاقتصادية",
+  "label": "negative",
+  "trap": null,
+  "source_ticker_query": "POUL.CA",
+  "date": "Thu, 12 Nov 2026 08:55:38 GMT"
+ },
+ {
+  "title": "أرباح إي إف چي القابضة تتراجع 15% إلى 720 مليون جنيه خلال الربع الثالث من 2026 - Masrawy",
+  "label": "negative",
+  "trap": null,
+  "source_ticker_query": "HRHO.CA",
+  "date": "Wed, 18 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "أرباح «إي إف جي القابضة» تتراجع 12.5% في أول 9 أشهر من 2026 - موقع الحرية الإخباري",
+  "label": "negative",
+  "trap": null,
+  "source_ticker_query": "HRHO.CA",
+  "date": "Wed, 18 Nov 2026 09:30:38 GMT"
+ },
+ {
+  "title": "أرباح فالمور القابضة تتراجع 19.86% خلال 9 أشهر رغم ارتفاع الإيرادات - Mubasher",
+  "label": "negative",
+  "trap": "profits-fall-despite-revenue-up",
+  "source_ticker_query": "EKHO.CA",
+  "date": "Sun, 15 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "أرباح \"بنك القاهرة\" تتراجع 20% في أول نتائج بعد طرحه بالبورصة المصرية - الشرق بلومبرغ",
+  "label": "negative",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "أرباح الدولية للمحاصيل الزراعية السنوية تهبط إلى 452 مليون جنيه - Mubasher",
+  "label": "negative",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Mon, 07 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "تراجع أرباح البنك التجاري الدولي مصر 17.4% بالربع الثالث، ما القصة؟ - Zawya",
+  "label": "negative",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Tue, 10 Nov 2026 11:28:00 GMT"
+ },
+ {
+  "title": "هبوط أرباح «عبر المحيطات للسياحة» ٣٥٪ - المصري اليوم",
+  "label": "negative",
+  "trap": "arabic-indic-digits",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "أوراسكوم للاستثمار تسجل خسائر مجمعة بـ884.1 مليون جنيه خلال 9 أشهر - أموال الغد",
+  "label": "negative",
+  "trap": "losses-reported",
+  "source_ticker_query": "EKHO.CA",
+  "date": "Mon, 16 Nov 2026 10:34:36 GMT"
+ },
+ {
+  "title": "أراب للتنمية تتحول إلى الخسارة وتتكبد 4.38 مليون جنيه خلال 9 أشهر - أموال الغد",
+  "label": "negative",
+  "trap": "swing-to-loss",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Thu, 12 Nov 2026 09:34:05 GMT"
+ },
+ {
+  "title": "كيما تقر عدم توزيع أرباح للمساهمين ومنح العاملين علاوة استثنائية 10% - جريدة المال",
+  "label": "negative",
+  "trap": "no-dividend",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Thu, 01 Oct 2026 07:00:00 GMT"
+ },
+ {
+  "title": "مجلس إدارة تعليم لخدمات الإدارة يوصي بعدم توزيع أرباح ويقرر شراء أسهم خزينة - مجلة البوصلة الاقتصادية",
+  "label": "negative",
+  "trap": "no-dividend",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Sun, 01 Nov 2026 07:00:00 GMT"
+ },
+ {
+  "title": "تراجع CIB يضغط على المؤشر الرئيسي بالبورصة.. وخسائر لشركتي جدوى وباندا - اليوم السابع",
+  "label": "negative",
+  "trap": "share-price-fall",
+  "source_ticker_query": "COMI.CA",
+  "date": "Sun, 13 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "أرباح \"بدجت السعودية\" تتراجع إلى 71.75 مليون ريال بالربع الثالث من 2026 - Mubasher",
+  "label": "negative",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Sun, 08 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "هشام عز العرب: أرباح التشغيل بـ«CIB» تنمو 18% خلال الربع الثالث من 2026.. والأرباح المستهدفة تصل إلى 85 مليار جنيه - بنوك اون لاين",
+  "label": "positive",
+  "trap": null,
+  "source_ticker_query": "COMI.CA",
+  "date": "Tue, 10 Nov 2026 23:28:00 GMT"
+ },
+ {
+  "title": "البورصة تعلن نهاية حق وموعد توزيع كوبون \"القاهرة للدواجن\" - جريدة المال",
+  "label": "neutral",
+  "trap": "procedural-schedule",
+  "source_ticker_query": "POUL.CA",
+  "date": "Sun, 01 Nov 2026 07:00:00 GMT"
+ },
+ {
+  "title": "«كيما» تدعو عموميتها لمناقشة توزيع أرباح العام المالي 2025-2026 - جريدة المال",
+  "label": "neutral",
+  "trap": "meeting-invitation",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Wed, 09 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "الرقابة المالية توافق على نشر إفصاح تداول القاهرة للدواجن بعد الاندماج مع 5 شركات - جريدة حابي",
+  "label": "neutral",
+  "trap": "procedural-regulatory",
+  "source_ticker_query": "POUL.CA",
+  "date": "Wed, 02 Sep 2026 09:09:41 GMT"
+ },
+ {
+  "title": "القاهرة للدواجن تبدأ التداول بعد قيد زيادة رأس المال الناتجة عن الاندماج الأحد المقبل - جريدة المال",
+  "label": "neutral",
+  "trap": "procedural-trading-start",
+  "source_ticker_query": "POUL.CA",
+  "date": "Tue, 22 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "الرقابة المالية تعتمد زيادة رأسمال \"القاهرة للدواجن\" المرخص إلى ملياري جنيه - جريدة البورصة",
+  "label": "neutral",
+  "trap": "procedural-capital",
+  "source_ticker_query": "POUL.CA",
+  "date": "Thu, 05 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "مباشر | القاهرة للدواجن تعلن تفاصيل توزيع أسهم الاندماج لزيادة رأس المال - Mubasher",
+  "label": "neutral",
+  "trap": "procedural-merger-shares",
+  "source_ticker_query": "POUL.CA",
+  "date": "Mon, 21 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "القصة الكاملة لقفزة رأس مال القاهرة للدواجن بـ1.3 مليار جنيه - اليوم السابع",
+  "label": "neutral",
+  "trap": "capital-not-profit",
+  "source_ticker_query": "POUL.CA",
+  "date": "Mon, 21 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "فلوس مجانية للمساهمين.. أوراسكوم وتنمية الصادرات توزعان أسهما بـ6.9 مليار جنيه - اليوم السابع",
+  "label": "neutral",
+  "trap": "bonus-shares-hype",
+  "source_ticker_query": "POUL.CA",
+  "date": "Tue, 22 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "البورصة تسمح بتحرك سعر سهم القاهرة للدواجن 35.19% هبوطاً وتحدد 27.09% للإيقاف المؤقت - مجلة البوصلة الاقتصادية",
+  "label": "neutral",
+  "trap": "procedural-price-band",
+  "source_ticker_query": "POUL.CA",
+  "date": "Sun, 15 Nov 2026 08:00:00 GMT"
+ },
+ {
+  "title": "عمومية مطاحن مصر العليا تقرر توزيع أرباح بـ 126 مليون جنيه وتنتخب مجلس إدارة جديد - مجلة البوصلة الاقتصادية",
+  "label": "positive",
+  "trap": "dividend-approved",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Mon, 23 Nov 2026 09:13:05 GMT"
+ },
+ {
+  "title": "مباشر | عمومية مصر لصناعة الكيماويات تعتمد توزيع كوبون نقدي يُصرف على دفعتين - Mubasher",
+  "label": "positive",
+  "trap": "dividend-approved",
+  "source_ticker_query": "COMI.CA",
+  "date": "Sun, 20 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "الأهلي فاروس: نتائج التجاري الدولي في الربع الثالث تمهد لمستوى أرباح قياسي - جريدة المال",
+  "label": "positive",
+  "trap": "analyst-record-view",
+  "source_ticker_query": "COMI.CA",
+  "date": "Tue, 10 Nov 2026 11:38:28 GMT"
+ },
+ {
+  "title": "بالبلدي : بنك التنمية الصناعية يحقق مليار جنيه صافي أرباح لأول مرة في تاريخه ويقر توزيعات أسهم مجانية - بالبلدي",
+  "label": "positive",
+  "trap": "first-time-profit",
+  "source_ticker_query": "COMI.CA",
+  "date": "Sun, 08 Nov 2026 14:04:39 GMT"
+ },
+ {
+  "title": "عمومية مطاحن شرق الدلتا تقرر توزيع 150 مليون جنيه على المساهمين - جريدة المال",
+  "label": "positive",
+  "trap": "dividend-approved",
+  "source_ticker_query": "ETEL.CA",
+  "date": "Mon, 05 Oct 2026 07:00:00 GMT"
+ },
+ {
+  "title": "صندوق يبيع 224.8 ألف سهم في \"فوري\" بقيمة تتجاوز 4.3 مليون جنيه - Mubasher",
+  "label": "neutral",
+  "trap": "stake-sale-disclosure",
+  "source_ticker_query": "HRHO.CA",
+  "date": "Thu, 10 Sep 2026 07:00:00 GMT"
+ },
+ {
+  "title": "البورصة توافق على قيد أسهم زيادة رأس المال المصدر والمدفوع لبنك قناة السويس لـ15 مليار جنيه - بنكي",
+  "label": "neutral",
+  "trap": "procedural-listing",
+  "source_ticker_query": "COMI.CA",
+  "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+ }
+]
