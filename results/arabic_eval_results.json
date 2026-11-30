@@ -1,0 +1,1854 @@
+{
+ "eval_set": "samples/arabic_eval_set.json",
+ "set_size": 48,
+ "trap_count": 32,
+ "translation_path": {
+  "model": "ProsusAI/finbert",
+  "accuracy": 0.75,
+  "trap_accuracy": 0.625,
+  "translation_failures": 0
+ },
+ "native_paths": {
+  "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+   "accuracy": 0.5417,
+   "trap_accuracy": 0.5312
+  },
+  "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+   "accuracy": 0.2917,
+   "trap_accuracy": 0.375
+  },
+  "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+   "accuracy": 0.4583,
+   "trap_accuracy": 0.4062
+  }
+ },
+ "best_native": "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual",
+ "native_promoted": false,
+ "ladder_first": "translate+finbert",
+ "items": [
+  {
+   "title": "أرباح \"مصر لصناعة الكيماويات\" ترتفع 35% خلال الربع الأول - جريدة البورصة",
+   "gold": "positive",
+   "trap": null,
+   "translation": "Profits of “Egypt Chemical Industries” rose 35% during the first quarter - Al Borsa Newspaper",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9376819729804993,
+    "negative": 0.01367633230984211,
+    "neutral": 0.048641636967659
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.964061975479126,
+      "negative": 0.0058069415390491486,
+      "neutral": 0.030131015926599503
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.4013381004333496,
+      "negative": 0.004415198229253292,
+      "neutral": 0.5942466259002686
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5910564661026001,
+      "negative": 0.006828397046774626,
+      "neutral": 0.4021151661872864
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح HSBC تقفز 32% في الربع الثالث.. وإعادة شراء أسهم بمليار دولار - بوابة المصرف",
+   "gold": "positive",
+   "trap": null,
+   "translation": "HSBC profits jump 32% in the third quarter... and a billion dollars worth of shares repurchased - the bank’s portal",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9316406846046448,
+    "negative": 0.022962845861911774,
+    "neutral": 0.045396529138088226
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9829370379447937,
+      "negative": 0.004132736474275589,
+      "neutral": 0.012930181808769703
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.33089011907577515,
+      "negative": 0.0045591192319989204,
+      "neutral": 0.6645507216453552
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.7364867925643921,
+      "negative": 0.004674724768847227,
+      "neutral": 0.2588385343551636
+     }
+    }
+   }
+  },
+  {
+   "title": "بنك القاهرة يحقق نموًا بنسبة 19% في الأرباح لترتفع إلى 13.1 مليار جنيه بنهاية الربع الثالث من 2026 - بنكي",
+   "gold": "positive",
+   "trap": null,
+   "translation": "Banque du Caire achieves a 19% growth in profits, rising to 13.1 billion pounds by the end of the third quarter of 2026 - Banky",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.950092077255249,
+    "negative": 0.016607344150543213,
+    "neutral": 0.03330051526427269
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9872845411300659,
+      "negative": 0.003697616746649146,
+      "neutral": 0.009017886593937874
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5855305790901184,
+      "negative": 0.0029275589622557163,
+      "neutral": 0.41154181957244873
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.7849310040473938,
+      "negative": 0.004455738700926304,
+      "neutral": 0.2106132209300995
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح بنك قناة السويس تسجل 5.7 مليار جنيه بأول 9 شهور من 2026 بنمو 13% - https://www.youlyou.com/",
+   "gold": "positive",
+   "trap": null,
+   "translation": "Suez Canal Bank profits record 5.7 billion pounds in the first 9 months of 2026, with a growth of 13% - https://www.youlyou.com/",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9225409626960754,
+    "negative": 0.013149618171155453,
+    "neutral": 0.06430936604738235
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9800333380699158,
+      "negative": 0.00444093206897378,
+      "neutral": 0.01552571915090084
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.4606483578681946,
+      "negative": 0.002981228055432439,
+      "neutral": 0.5363703966140747
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6824808120727539,
+      "negative": 0.004602075554430485,
+      "neutral": 0.3129170536994934
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح «المصرية للاتصالات» ترتفع 39% إلى 8.981 مليار جنيه بالربع الثالث 2026 - بوابة التكنولوجيا المالية",
+   "gold": "positive",
+   "trap": null,
+   "translation": "Telecom Egypt’s profits rise 39% to 8.981 billion pounds in the third quarter of 2026 - Financial Technology Portal",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9341387748718262,
+    "negative": 0.013746128417551517,
+    "neutral": 0.0521150678396225
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9780640602111816,
+      "negative": 0.00411695521324873,
+      "neutral": 0.01781897246837616
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.46769002079963684,
+      "negative": 0.0026763358619064093,
+      "neutral": 0.529633641242981
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6115423440933228,
+      "negative": 0.004308886826038361,
+      "neutral": 0.3841486871242523
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح «المصري الخليجي» ترتفع إلى 3.44 مليار جنيه خلال 9 أشهر من 2026 - بوابة المصرف",
+   "gold": "positive",
+   "trap": null,
+   "translation": "Profits of “Al-Masry Gulf” company rise to 3.44 billion pounds within 9 months of 2026 - the bank’s portal",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.8439791798591614,
+    "negative": 0.011552891694009304,
+    "neutral": 0.14446790516376495
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9767417907714844,
+      "negative": 0.004096749238669872,
+      "neutral": 0.019161483272910118
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.406231164932251,
+      "negative": 0.002896092599257827,
+      "neutral": 0.5908727645874023
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6261061429977417,
+      "negative": 0.0046129971742630005,
+      "neutral": 0.3692808449268341
+     }
+    }
+   }
+  },
+  {
+   "title": "إيرادات \"إي إف جي القابضة\" ترتفع 5% إلى 125 مليون دولار في الربع الثالث - Forbes Middle East",
+   "gold": "positive",
+   "trap": null,
+   "translation": "EFG Holdings revenues rise 5% to $125 million in the third quarter - Forbes Middle East",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9496997594833374,
+    "negative": 0.020731886848807335,
+    "neutral": 0.0295682642608881
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9509943723678589,
+      "negative": 0.00411172304302454,
+      "neutral": 0.044893912971019745
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6086832284927368,
+      "negative": 0.0034947036765515804,
+      "neutral": 0.38782209157943726
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.8004538416862488,
+      "negative": 0.0019873962737619877,
+      "neutral": 0.19755873084068298
+     }
+    }
+   }
+  },
+  {
+   "title": "إيرادات 6 شركات عقارية كبرى تقفز 23%.. والأرباح تنمو 13% بالنصف الأول من 2026 - بوابة الشروق",
+   "gold": "positive",
+   "trap": null,
+   "translation": "Revenues of 6 major real estate companies jump 23%... and profits grow 13% in the first half of 2026 - Shorouk Gate",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.946965217590332,
+    "negative": 0.020102638751268387,
+    "neutral": 0.03293218836188316
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9795342683792114,
+      "negative": 0.00434534065425396,
+      "neutral": 0.01612043008208275
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.2597533166408539,
+      "negative": 0.0034311111085116863,
+      "neutral": 0.7368155717849731
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.801073431968689,
+      "negative": 0.0028373294044286013,
+      "neutral": 0.19608919322490692
+     }
+    }
+   }
+  },
+  {
+   "title": "مباشر | خسائر النعيم القابضة للاستثمارات تتراجع 78.43% خلال 9 أشهر - Mubasher",
+   "gold": "positive",
+   "trap": "losses-narrow",
+   "translation": "Live | Naeem Holding Investments’ losses decline by 78.43% in 9 months - Mubasher",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.48803889751434326,
+    "negative": 0.4194941222667694,
+    "neutral": 0.09246699512004852
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.37148407101631165,
+      "negative": 0.02295050211250782,
+      "neutral": 0.6055654287338257
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.012214039452373981,
+      "negative": 0.04673177748918533,
+      "neutral": 0.9410542249679565
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.027728181332349777,
+      "negative": 0.23202425241470337,
+      "neutral": 0.7402475476264954
+     }
+    }
+   }
+  },
+  {
+   "title": "«المعدات القابضة» الكويتية تتحول للربحية بـ368.5 ألف دينار خلال 9 أشهر - صحيفة اخبارنا",
+   "gold": "positive",
+   "trap": "swing-to-profit",
+   "translation": "Kuwaiti Equipment Holding Company turns profitable with 368.5 thousand dinars within 9 months - Akhbarna newspaper",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.8836866617202759,
+    "negative": 0.0120510533452034,
+    "neutral": 0.10426221787929535
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9612337350845337,
+      "negative": 0.0033787686843425035,
+      "neutral": 0.035387519747018814
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.08749604970216751,
+      "negative": 0.005794023163616657,
+      "neutral": 0.9067099094390869
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.45415210723876953,
+      "negative": 0.004911424592137337,
+      "neutral": 0.5409365296363831
+     }
+    }
+   }
+  },
+  {
+   "title": "القاهرة للدواجن تقرر توزيع 3.4 مليار جنيه للمساهمين عن أرباح 2025 - https://www.youlyou.com/",
+   "gold": "positive",
+   "trap": "dividend-approved",
+   "translation": "Cairo Poultry Company decides to distribute 3.4 billion pounds to shareholders for 2025 profits - https://www.youlyou.com/",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.10848325490951538,
+    "negative": 0.011836550198495388,
+    "neutral": 0.8796802759170532
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.8968263864517212,
+      "negative": 0.004206193145364523,
+      "neutral": 0.09896744787693024
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.24653729796409607,
+      "negative": 0.0016869115643203259,
+      "neutral": 0.751775860786438
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.20519138872623444,
+      "negative": 0.007736864034086466,
+      "neutral": 0.7870717644691467
+     }
+    }
+   }
+  },
+  {
+   "title": "إي فاينانس توافق على توزيع أرباح بمبلغ 410.6 مليون جنيه عن النصف الأول - جريدة حابي",
+   "gold": "positive",
+   "trap": "dividend-approved",
+   "translation": "e-Finance agrees to distribute profits amounting to 410.6 million pounds for the first half - Hapi newspaper",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.6882035136222839,
+    "negative": 0.009433635510504246,
+    "neutral": 0.302362859249115
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9434958100318909,
+      "negative": 0.00400281697511673,
+      "neutral": 0.052501380443573
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.2992592453956604,
+      "negative": 0.0029204946476966143,
+      "neutral": 0.6978203058242798
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.2460656315088272,
+      "negative": 0.007492006290704012,
+      "neutral": 0.746442437171936
+     }
+    }
+   }
+  },
+  {
+   "title": "عمومية \"مصر للألومنيوم\" تعتمد توزيع 15 جنيهًا للسهم - جريدة البورصة",
+   "gold": "positive",
+   "trap": "dividend-approved",
+   "translation": "The General Assembly of “Egypt Aluminum” approves a distribution of 15 pounds per share - Al Borsa Newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.3254525363445282,
+    "negative": 0.010669766925275326,
+    "neutral": 0.6638777852058411
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.15536467730998993,
+      "negative": 0.006183639634400606,
+      "neutral": 0.838451623916626
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.058174338191747665,
+      "negative": 0.002330177230760455,
+      "neutral": 0.9394955039024353
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.019099967554211617,
+      "negative": 0.006078375969082117,
+      "neutral": 0.9748216271400452
+     }
+    }
+   }
+  },
+  {
+   "title": "العربية للأسمنت تقترح توزيع كوبون نقدي للمساهمين - جريدة المال",
+   "gold": "positive",
+   "trap": "dividend-proposed",
+   "translation": "Arabian Cement proposes to distribute a cash coupon to shareholders - Al Mal newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.13111762702465057,
+    "negative": 0.008209760300815105,
+    "neutral": 0.860672652721405
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9634412527084351,
+      "negative": 0.0031847183126956224,
+      "neutral": 0.03337395191192627
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.09221163392066956,
+      "negative": 0.002443133620545268,
+      "neutral": 0.9053452014923096
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.052165061235427856,
+      "negative": 0.005546942353248596,
+      "neutral": 0.9422880411148071
+     }
+    }
+   }
+  },
+  {
+   "title": "اعتماد سياسة توزيع أرباح نقدية بنسبة 70% من صافي الربح سنوياً على المساهمين - CNBC عربية",
+   "gold": "positive",
+   "trap": "dividend-policy",
+   "translation": "Adopting a policy of distributing cash dividends of 70% of net profit annually to shareholders - CNBC Arabia",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.08183713257312775,
+    "negative": 0.01003535371273756,
+    "neutral": 0.90812748670578
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9619172215461731,
+      "negative": 0.00392945297062397,
+      "neutral": 0.03415333479642868
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.1584233045578003,
+      "negative": 0.0030166173819452524,
+      "neutral": 0.8385601043701172
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.057772133499383926,
+      "negative": 0.003204006003215909,
+      "neutral": 0.9390238523483276
+     }
+    }
+   }
+  },
+  {
+   "title": "\"السويدي إلكتريك\" توقع عقدين لربط محطة الضبعة بالشبكة القومية للكهرباء - جريدة البورصة",
+   "gold": "positive",
+   "trap": "contract-win",
+   "translation": "Elsewedy Electric signs two contracts to connect the Dabaa station to the national electricity grid - Borsa Newspaper",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.924558699131012,
+    "negative": 0.010770629160106182,
+    "neutral": 0.06467070430517197
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6755684018135071,
+      "negative": 0.005407160613685846,
+      "neutral": 0.3190244138240814
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.058078568428754807,
+      "negative": 0.0018810722976922989,
+      "neutral": 0.9400403499603271
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.0781770795583725,
+      "negative": 0.0018861794378608465,
+      "neutral": 0.9199367761611938
+     }
+    }
+   }
+  },
+  {
+   "title": "رغم ارتفاع الإيرادات.. أرباح القاهرة للدواجن تهبط 39% بأول 9 شهور من 2026 - https://www.youlyou.com/",
+   "gold": "negative",
+   "trap": "profits-fall-despite-revenue-up",
+   "translation": "Despite the increase in revenues.. Cairo Poultry’s profits fall by 39% in the first 9 months of 2026 - https://www.youlyou.com/",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.007859241217374802,
+    "negative": 0.9741653800010681,
+    "neutral": 0.01797541044652462
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9819254875183105,
+      "negative": 0.005248835310339928,
+      "neutral": 0.01282564178109169
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.2318836897611618,
+      "negative": 0.005237571429461241,
+      "neutral": 0.7628787755966187
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.09859699010848999,
+      "negative": 0.02534445747733116,
+      "neutral": 0.8760585784912109
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح القاهرة للدواجن تنخفض إلى 1.4 مليار جنيه في 9 أشهر - مجلة البوصلة الاقتصادية",
+   "gold": "negative",
+   "trap": null,
+   "translation": "Cairo Poultry’s profits drop to 1.4 billion pounds in 9 months - Al-Bousala Al-Eqtisadiah Magazine",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.007787914946675301,
+    "negative": 0.9609420299530029,
+    "neutral": 0.03127005323767662
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.679317831993103,
+      "negative": 0.03095429763197899,
+      "neutral": 0.2897278368473053
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.2064114212989807,
+      "negative": 0.005506496410816908,
+      "neutral": 0.7880820631980896
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.09951092302799225,
+      "negative": 0.009198727086186409,
+      "neutral": 0.8912903070449829
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح إي إف چي القابضة تتراجع 15% إلى 720 مليون جنيه خلال الربع الثالث من 2026 - Masrawy",
+   "gold": "negative",
+   "trap": null,
+   "translation": "EFG Holding’s profits decline 15% to 720 million pounds during the third quarter of 2026 - Masrawy",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.012271570041775703,
+    "negative": 0.9735374450683594,
+    "neutral": 0.014190913178026676
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.930465579032898,
+      "negative": 0.006673968397080898,
+      "neutral": 0.06286045908927917
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.3938795328140259,
+      "negative": 0.004399268887937069,
+      "neutral": 0.6017212271690369
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5969756841659546,
+      "negative": 0.0068198577500879765,
+      "neutral": 0.39620447158813477
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح «إي إف جي القابضة» تتراجع 12.5% في أول 9 أشهر من 2026 - موقع الحرية الإخباري",
+   "gold": "negative",
+   "trap": null,
+   "translation": "EFG Holding’s profits decline 12.5% ​​in the first 9 months of 2026 - Al Hurriya News Website",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.007496626116335392,
+    "negative": 0.9647907018661499,
+    "neutral": 0.02771267108619213
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.8742861747741699,
+      "negative": 0.008524119853973389,
+      "neutral": 0.11718975752592087
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.41682127118110657,
+      "negative": 0.004316916223615408,
+      "neutral": 0.5788617730140686
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.2110128104686737,
+      "negative": 0.004548731725662947,
+      "neutral": 0.7844384908676147
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح فالمور القابضة تتراجع 19.86% خلال 9 أشهر رغم ارتفاع الإيرادات - Mubasher",
+   "gold": "negative",
+   "trap": "profits-fall-despite-revenue-up",
+   "translation": "Valmor Holdings’ profits decline by 19.86% in 9 months despite the increase in revenues - Mubasher",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.013109755702316761,
+    "negative": 0.9682826995849609,
+    "neutral": 0.01860746741294861
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.7759084701538086,
+      "negative": 0.016243036836385727,
+      "neutral": 0.20784848928451538
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.26805126667022705,
+      "negative": 0.01051629800349474,
+      "neutral": 0.7214324474334717
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5018941760063171,
+      "negative": 0.007065142970532179,
+      "neutral": 0.4910407066345215
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح \"بنك القاهرة\" تتراجع 20% في أول نتائج بعد طرحه بالبورصة المصرية - الشرق بلومبرغ",
+   "gold": "negative",
+   "trap": null,
+   "translation": "Banque du Caire’s profits decline by 20% in the first results after its listing on the Egyptian Stock Exchange - Al Sharq Bloomberg",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.008338936604559422,
+    "negative": 0.9761122465133667,
+    "neutral": 0.015548874624073505
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.7416427135467529,
+      "negative": 0.017343789339065552,
+      "neutral": 0.2410135418176651
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.508965253829956,
+      "negative": 0.005763757508248091,
+      "neutral": 0.4852709174156189
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5412288904190063,
+      "negative": 0.009706373326480389,
+      "neutral": 0.4490647614002228
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح الدولية للمحاصيل الزراعية السنوية تهبط إلى 452 مليون جنيه - Mubasher",
+   "gold": "negative",
+   "trap": null,
+   "translation": "International Agricultural Crops’ annual profits fall to 452 million pounds - Mubasher",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.008811531588435173,
+    "negative": 0.9510879516601562,
+    "neutral": 0.04010048881173134
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9674144983291626,
+      "negative": 0.005871012341231108,
+      "neutral": 0.026714492589235306
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.2168167233467102,
+      "negative": 0.00491367420181632,
+      "neutral": 0.7782696485519409
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5454766154289246,
+      "negative": 0.008181123062968254,
+      "neutral": 0.4463422894477844
+     }
+    }
+   }
+  },
+  {
+   "title": "تراجع أرباح البنك التجاري الدولي مصر 17.4% بالربع الثالث، ما القصة؟ - Zawya",
+   "gold": "negative",
+   "trap": null,
+   "translation": "Commercial International Bank Egypt’s profits fell 17.4% in the third quarter. What’s the story? - Zawya",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.008963323198258877,
+    "negative": 0.9311302304267883,
+    "neutral": 0.05990650877356529
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.0640849769115448,
+      "negative": 0.448005348443985,
+      "neutral": 0.4879096448421478
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.012795372866094112,
+      "negative": 0.05352291464805603,
+      "neutral": 0.9336816668510437
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.021623656153678894,
+      "negative": 0.07375245541334152,
+      "neutral": 0.9046238660812378
+     }
+    }
+   }
+  },
+  {
+   "title": "هبوط أرباح «عبر المحيطات للسياحة» ٣٥٪ - المصري اليوم",
+   "gold": "negative",
+   "trap": "arabic-indic-digits",
+   "translation": "Transoceanic Tourism’s profits fell by 35% - Al-Masry Al-Youm",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.008538283407688141,
+    "negative": 0.9682767987251282,
+    "neutral": 0.02318488247692585
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6660638451576233,
+      "negative": 0.022688517346978188,
+      "neutral": 0.31124767661094666
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.010989252477884293,
+      "negative": 0.21570704877376556,
+      "neutral": 0.7733036875724792
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.0410287007689476,
+      "negative": 0.13543930649757385,
+      "neutral": 0.823531985282898
+     }
+    }
+   }
+  },
+  {
+   "title": "أوراسكوم للاستثمار تسجل خسائر مجمعة بـ884.1 مليون جنيه خلال 9 أشهر - أموال الغد",
+   "gold": "negative",
+   "trap": "losses-reported",
+   "translation": "Orascom Investment records consolidated losses of 884.1 million pounds within 9 months - Amwal Al-Ghad",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.010732668451964855,
+    "negative": 0.951780378818512,
+    "neutral": 0.03748701512813568
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9010255932807922,
+      "negative": 0.007154923398047686,
+      "neutral": 0.09181944280862808
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.022286470979452133,
+      "negative": 0.21849948167800903,
+      "neutral": 0.7592139840126038
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.0429818294942379,
+      "negative": 0.09396230429410934,
+      "neutral": 0.8630558848381042
+     }
+    }
+   }
+  },
+  {
+   "title": "أراب للتنمية تتحول إلى الخسارة وتتكبد 4.38 مليون جنيه خلال 9 أشهر - أموال الغد",
+   "gold": "negative",
+   "trap": "swing-to-loss",
+   "translation": "Arab Development turns to a loss and incurs 4.38 million pounds within 9 months - Amwal Al-Ghad",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.03419412299990654,
+    "negative": 0.845532238483429,
+    "neutral": 0.12027368694543839
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "negative",
+     "probs": {
+      "positive": 0.043426286429166794,
+      "negative": 0.6957787275314331,
+      "neutral": 0.2607950270175934
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.017077157273888588,
+      "negative": 0.1660454124212265,
+      "neutral": 0.8168774843215942
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "negative",
+     "probs": {
+      "positive": 0.030667532235383987,
+      "negative": 0.5343064069747925,
+      "neutral": 0.4350261390209198
+     }
+    }
+   }
+  },
+  {
+   "title": "كيما تقر عدم توزيع أرباح للمساهمين ومنح العاملين علاوة استثنائية 10% - جريدة المال",
+   "gold": "negative",
+   "trap": "no-dividend",
+   "translation": "In order to approve the non-distribution of profits to shareholders and grant employees an exceptional bonus of 10% - Al Mal newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.14782384037971497,
+    "negative": 0.00908625591546297,
+    "neutral": 0.8430898785591125
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.297372430562973,
+      "negative": 0.24452239274978638,
+      "neutral": 0.458105206489563
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.05202437564730644,
+      "negative": 0.027894146740436554,
+      "neutral": 0.9200814366340637
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.007438094820827246,
+      "negative": 0.009649350307881832,
+      "neutral": 0.982912540435791
+     }
+    }
+   }
+  },
+  {
+   "title": "مجلس إدارة تعليم لخدمات الإدارة يوصي بعدم توزيع أرباح ويقرر شراء أسهم خزينة - مجلة البوصلة الاقتصادية",
+   "gold": "negative",
+   "trap": "no-dividend",
+   "translation": "The Board of Directors of Talim Management Services recommends not distributing dividends and decides to purchase treasury shares - Al-Bosala Al-Eqtisadiah Magazine",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.03849025443196297,
+    "negative": 0.0332803837954998,
+    "neutral": 0.9282293319702148
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.05520666763186455,
+      "negative": 0.17542563378810883,
+      "neutral": 0.7693676948547363
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.01802155189216137,
+      "negative": 0.02119825966656208,
+      "neutral": 0.960780143737793
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.015411407686769962,
+      "negative": 0.017213722690939903,
+      "neutral": 0.9673749208450317
+     }
+    }
+   }
+  },
+  {
+   "title": "تراجع CIB يضغط على المؤشر الرئيسي بالبورصة.. وخسائر لشركتي جدوى وباندا - اليوم السابع",
+   "gold": "negative",
+   "trap": "share-price-fall",
+   "translation": "The decline of CIB puts pressure on the main index of the stock exchange... and losses for Jadwa and Panda companies - Youm7",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.00943619105964899,
+    "negative": 0.965338945388794,
+    "neutral": 0.025224804878234863
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "negative",
+     "probs": {
+      "positive": 0.010361370630562305,
+      "negative": 0.9513193964958191,
+      "neutral": 0.03831925615668297
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.00806510727852583,
+      "negative": 0.11664102971553802,
+      "neutral": 0.8752938508987427
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.02449283003807068,
+      "negative": 0.07735399156808853,
+      "neutral": 0.8981531858444214
+     }
+    }
+   }
+  },
+  {
+   "title": "أرباح \"بدجت السعودية\" تتراجع إلى 71.75 مليون ريال بالربع الثالث من 2026 - Mubasher",
+   "gold": "negative",
+   "trap": null,
+   "translation": "Budget Saudi Arabia’s profits decline to 71.75 million riyals in the third quarter of 2026 - Mubasher",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.007919058203697205,
+    "negative": 0.9699636101722717,
+    "neutral": 0.02211737632751465
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6818407773971558,
+      "negative": 0.015585982240736485,
+      "neutral": 0.3025732934474945
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.6417397260665894,
+      "negative": 0.005486311390995979,
+      "neutral": 0.3527739942073822
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.4917381703853607,
+      "negative": 0.006067843642085791,
+      "neutral": 0.5021939873695374
+     }
+    }
+   }
+  },
+  {
+   "title": "هشام عز العرب: أرباح التشغيل بـ«CIB» تنمو 18% خلال الربع الثالث من 2026.. والأرباح المستهدفة تصل إلى 85 مليار جنيه - بنوك اون لاين",
+   "gold": "positive",
+   "trap": null,
+   "translation": "Hisham Ezz Al-Arab: Operating profits at CIB grow 18% during the third quarter of 2026... and targeted profits reach 85 billion pounds - Online Banks",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9475642442703247,
+    "negative": 0.013436133973300457,
+    "neutral": 0.038999635726213455
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.983705997467041,
+      "negative": 0.004101472906768322,
+      "neutral": 0.012192538008093834
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.35763052105903625,
+      "negative": 0.0024129694793373346,
+      "neutral": 0.639956533908844
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.7940129041671753,
+      "negative": 0.003820503130555153,
+      "neutral": 0.20216666162014008
+     }
+    }
+   }
+  },
+  {
+   "title": "البورصة تعلن نهاية حق وموعد توزيع كوبون \"القاهرة للدواجن\" - جريدة المال",
+   "gold": "neutral",
+   "trap": "procedural-schedule",
+   "translation": "The Stock Exchange announces the end of the right and date of distributing the “Cairo Poultry” coupon - Al Mal newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.0174013152718544,
+    "negative": 0.06619775295257568,
+    "neutral": 0.9164009690284729
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.11959197372198105,
+      "negative": 0.007669275626540184,
+      "neutral": 0.872738778591156
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.00943207647651434,
+      "negative": 0.001786407083272934,
+      "neutral": 0.9887815117835999
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.012371043674647808,
+      "negative": 0.0059496392495930195,
+      "neutral": 0.9816793203353882
+     }
+    }
+   }
+  },
+  {
+   "title": "«كيما» تدعو عموميتها لمناقشة توزيع أرباح العام المالي 2025-2026 - جريدة المال",
+   "gold": "neutral",
+   "trap": "meeting-invitation",
+   "translation": "KIMA invites its general assembly to discuss the distribution of profits for the fiscal year 2025-2026 - Al Mal newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.052797216922044754,
+    "negative": 0.013750245794653893,
+    "neutral": 0.9334526062011719
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9218153357505798,
+      "negative": 0.003550020745024085,
+      "neutral": 0.0746345967054367
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.021616613492369652,
+      "negative": 0.002066594548523426,
+      "neutral": 0.9763168096542358
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.01897239126265049,
+      "negative": 0.006204168312251568,
+      "neutral": 0.9748234152793884
+     }
+    }
+   }
+  },
+  {
+   "title": "الرقابة المالية توافق على نشر إفصاح تداول القاهرة للدواجن بعد الاندماج مع 5 شركات - جريدة حابي",
+   "gold": "neutral",
+   "trap": "procedural-regulatory",
+   "translation": "The Financial Supervision Authority approves the publication of the Cairo Poultry Trading Disclosure after merging with 5 companies - Hapi Newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.07564150542020798,
+    "negative": 0.011842290870845318,
+    "neutral": 0.912516176700592
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.040032658725976944,
+      "negative": 0.25601911544799805,
+      "neutral": 0.7039481997489929
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.04612554982304573,
+      "negative": 0.0018574143759906292,
+      "neutral": 0.952017068862915
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.01715473271906376,
+      "negative": 0.003579517127946019,
+      "neutral": 0.9792657494544983
+     }
+    }
+   }
+  },
+  {
+   "title": "القاهرة للدواجن تبدأ التداول بعد قيد زيادة رأس المال الناتجة عن الاندماج الأحد المقبل - جريدة المال",
+   "gold": "neutral",
+   "trap": "procedural-trading-start",
+   "translation": "Cairo Poultry begins trading after registering the capital increase resulting from the merger next Sunday - Al Mal newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.14276401698589325,
+    "negative": 0.009849226102232933,
+    "neutral": 0.8473867774009705
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.10330309718847275,
+      "negative": 0.01318034902215004,
+      "neutral": 0.8835165500640869
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.025994151830673218,
+      "negative": 0.003323520300909877,
+      "neutral": 0.9706823825836182
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.022859159857034683,
+      "negative": 0.004065061919391155,
+      "neutral": 0.973075807094574
+     }
+    }
+   }
+  },
+  {
+   "title": "الرقابة المالية تعتمد زيادة رأسمال \"القاهرة للدواجن\" المرخص إلى ملياري جنيه - جريدة البورصة",
+   "gold": "neutral",
+   "trap": "procedural-capital",
+   "translation": "The Financial Supervision Authority approves increasing the licensed capital of Cairo Poultry Company to two billion pounds - Al Borsa Newspaper",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.7429214715957642,
+    "negative": 0.00808618776500225,
+    "neutral": 0.24899232387542725
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9226507544517517,
+      "negative": 0.0044543263502418995,
+      "neutral": 0.07289491593837738
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.14371657371520996,
+      "negative": 0.0030384587589651346,
+      "neutral": 0.853244960308075
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.1762416958808899,
+      "negative": 0.00643376586958766,
+      "neutral": 0.8173245191574097
+     }
+    }
+   }
+  },
+  {
+   "title": "مباشر | القاهرة للدواجن تعلن تفاصيل توزيع أسهم الاندماج لزيادة رأس المال - Mubasher",
+   "gold": "neutral",
+   "trap": "procedural-merger-shares",
+   "translation": "Live | Cairo Poultry Company announces details of the distribution of merger shares to increase capital - Mubasher",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.3725549876689911,
+    "negative": 0.011012667790055275,
+    "neutral": 0.6164323687553406
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.7702372670173645,
+      "negative": 0.0035836100578308105,
+      "neutral": 0.2261790782213211
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.018660342320799828,
+      "negative": 0.0015919284196570516,
+      "neutral": 0.9797477126121521
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.009060974232852459,
+      "negative": 0.002008559415116906,
+      "neutral": 0.9889305233955383
+     }
+    }
+   }
+  },
+  {
+   "title": "القصة الكاملة لقفزة رأس مال القاهرة للدواجن بـ1.3 مليار جنيه - اليوم السابع",
+   "gold": "neutral",
+   "trap": "capital-not-profit",
+   "translation": "The full story of Cairo Poultry’s capital jump to 1.3 billion pounds - Youm7",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.07592590898275375,
+    "negative": 0.013933433219790459,
+    "neutral": 0.9101406335830688
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "negative",
+     "probs": {
+      "positive": 0.009429167956113815,
+      "negative": 0.9665892720222473,
+      "neutral": 0.023981453850865364
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.010946622118353844,
+      "negative": 0.006708100438117981,
+      "neutral": 0.9823452830314636
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.30797725915908813,
+      "negative": 0.007263174280524254,
+      "neutral": 0.6847595572471619
+     }
+    }
+   }
+  },
+  {
+   "title": "فلوس مجانية للمساهمين.. أوراسكوم وتنمية الصادرات توزعان أسهما بـ6.9 مليار جنيه - اليوم السابع",
+   "gold": "neutral",
+   "trap": "bonus-shares-hype",
+   "translation": "Free money for shareholders... Orascom and Export Development distribute shares worth 6.9 billion pounds - Youm7",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.1156308725476265,
+    "negative": 0.008103168569505215,
+    "neutral": 0.8762659430503845
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9446420073509216,
+      "negative": 0.0040238164365291595,
+      "neutral": 0.0513341948390007
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.26543885469436646,
+      "negative": 0.002783250529319048,
+      "neutral": 0.7317778468132019
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.3742664158344269,
+      "negative": 0.003549305722117424,
+      "neutral": 0.6221842765808105
+     }
+    }
+   }
+  },
+  {
+   "title": "البورصة تسمح بتحرك سعر سهم القاهرة للدواجن 35.19% هبوطاً وتحدد 27.09% للإيقاف المؤقت - مجلة البوصلة الاقتصادية",
+   "gold": "neutral",
+   "trap": "procedural-price-band",
+   "translation": "The Stock Exchange allows Cairo Poultry’s share price to move 35.19% down and sets 27.09% for a temporary halt - Al Bawsala Economic Magazine",
+   "translate_finbert_pred": "negative",
+   "translate_finbert_probs": {
+    "positive": 0.01416066661477089,
+    "negative": 0.8531586527824402,
+    "neutral": 0.13268069922924042
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.1238662526011467,
+      "negative": 0.027315637096762657,
+      "neutral": 0.8488181233406067
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.018233247101306915,
+      "negative": 0.006354691460728645,
+      "neutral": 0.9754120707511902
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.03248259425163269,
+      "negative": 0.0038300384767353535,
+      "neutral": 0.9636874198913574
+     }
+    }
+   }
+  },
+  {
+   "title": "عمومية مطاحن مصر العليا تقرر توزيع أرباح بـ 126 مليون جنيه وتنتخب مجلس إدارة جديد - مجلة البوصلة الاقتصادية",
+   "gold": "positive",
+   "trap": "dividend-approved",
+   "translation": "The General Assembly of Upper Egypt Mills decides to distribute profits of 126 million pounds and elects a new board of directors - Al-Bosala Economic Magazine",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.0576254241168499,
+    "negative": 0.014285300858318806,
+    "neutral": 0.9280892610549927
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.8672674298286438,
+      "negative": 0.0058613731525838375,
+      "neutral": 0.12687118351459503
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.02917754277586937,
+      "negative": 0.0029942202381789684,
+      "neutral": 0.9678282737731934
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.0379917286336422,
+      "negative": 0.004440851975232363,
+      "neutral": 0.9575674533843994
+     }
+    }
+   }
+  },
+  {
+   "title": "مباشر | عمومية مصر لصناعة الكيماويات تعتمد توزيع كوبون نقدي يُصرف على دفعتين - Mubasher",
+   "gold": "positive",
+   "trap": "dividend-approved",
+   "translation": "Live | The General Assembly of Egypt for Chemical Industry approves the distribution of a cash coupon to be disbursed in two payments - Mubasher",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.17409047484397888,
+    "negative": 0.01248342078179121,
+    "neutral": 0.8134260773658752
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.8918466567993164,
+      "negative": 0.0033204401843249798,
+      "neutral": 0.10483291745185852
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.021426578983664513,
+      "negative": 0.0037775803357362747,
+      "neutral": 0.9747958779335022
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.015571992844343185,
+      "negative": 0.0041669197380542755,
+      "neutral": 0.9802610874176025
+     }
+    }
+   }
+  },
+  {
+   "title": "الأهلي فاروس: نتائج التجاري الدولي في الربع الثالث تمهد لمستوى أرباح قياسي - جريدة المال",
+   "gold": "positive",
+   "trap": "analyst-record-view",
+   "translation": "Al Ahly Pharos: Commercial International results in the third quarter pave the way for a record level of profits - Al Mal newspaper",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9528450965881348,
+    "negative": 0.014162609353661537,
+    "neutral": 0.032992299646139145
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9842202663421631,
+      "negative": 0.004215425346046686,
+      "neutral": 0.0115642249584198
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.4715089201927185,
+      "negative": 0.0020134265068918467,
+      "neutral": 0.5264776945114136
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.7799995541572571,
+      "negative": 0.004414286930114031,
+      "neutral": 0.21558620035648346
+     }
+    }
+   }
+  },
+  {
+   "title": "بالبلدي : بنك التنمية الصناعية يحقق مليار جنيه صافي أرباح لأول مرة في تاريخه ويقر توزيعات أسهم مجانية - بالبلدي",
+   "gold": "positive",
+   "trap": "first-time-profit",
+   "translation": "Baladi: The Industrial Development Bank achieves one billion pounds in net profits for the first time in its history and approves free stock dividends - Baladi",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.9072161912918091,
+    "negative": 0.010209809057414532,
+    "neutral": 0.08257409185171127
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.986914336681366,
+      "negative": 0.003851562039926648,
+      "neutral": 0.009234119206666946
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5008084177970886,
+      "negative": 0.0018574551213532686,
+      "neutral": 0.4973341226577759
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.4454532265663147,
+      "negative": 0.003305753692984581,
+      "neutral": 0.5512409806251526
+     }
+    }
+   }
+  },
+  {
+   "title": "عمومية مطاحن شرق الدلتا تقرر توزيع 150 مليون جنيه على المساهمين - جريدة المال",
+   "gold": "positive",
+   "trap": "dividend-approved",
+   "translation": "The General Assembly of East Delta Mills decides to distribute 150 million pounds to shareholders - Al Mal newspaper",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.10022222995758057,
+    "negative": 0.009915192611515522,
+    "neutral": 0.8898625373840332
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5531107187271118,
+      "negative": 0.009295363910496235,
+      "neutral": 0.43759384751319885
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.037732940167188644,
+      "negative": 0.003200382925570011,
+      "neutral": 0.9590666890144348
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.03461484611034393,
+      "negative": 0.008192990906536579,
+      "neutral": 0.9571921229362488
+     }
+    }
+   }
+  },
+  {
+   "title": "صندوق يبيع 224.8 ألف سهم في \"فوري\" بقيمة تتجاوز 4.3 مليون جنيه - Mubasher",
+   "gold": "neutral",
+   "trap": "stake-sale-disclosure",
+   "translation": "A fund sells 224.8 thousand shares in “Fawry” at a value exceeding 4.3 million pounds - Mubasher",
+   "translate_finbert_pred": "neutral",
+   "translate_finbert_probs": {
+    "positive": 0.045097172260284424,
+    "negative": 0.017601432278752327,
+    "neutral": 0.9373014569282532
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.5914792418479919,
+      "negative": 0.008964498527348042,
+      "neutral": 0.39955630898475647
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.20891039073467255,
+      "negative": 0.003005578648298979,
+      "neutral": 0.788084089756012
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.011227788403630257,
+      "negative": 0.006596619263291359,
+      "neutral": 0.9821756482124329
+     }
+    }
+   }
+  },
+  {
+   "title": "البورصة توافق على قيد أسهم زيادة رأس المال المصدر والمدفوع لبنك قناة السويس لـ15 مليار جنيه - بنكي",
+   "gold": "neutral",
+   "trap": "procedural-listing",
+   "translation": "The Stock Exchange approves the registration of shares of the issued and paid-up capital increase of Suez Canal Bank to 15 billion pounds - Banking",
+   "translate_finbert_pred": "positive",
+   "translate_finbert_probs": {
+    "positive": 0.5724955797195435,
+    "negative": 0.00931805931031704,
+    "neutral": 0.41818639636039734
+   },
+   "native": {
+    "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": {
+     "pred": "positive",
+     "probs": {
+      "positive": 0.9525858163833618,
+      "negative": 0.003722070949152112,
+      "neutral": 0.043692100793123245
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.06054021418094635,
+      "negative": 0.0041996571235358715,
+      "neutral": 0.9352601170539856
+     }
+    },
+    "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment": {
+     "pred": "neutral",
+     "probs": {
+      "positive": 0.053952161222696304,
+      "negative": 0.00601176219061017,
+      "neutral": 0.9400360584259033
+     }
+    }
+   }
+  }
+ ]
+}
